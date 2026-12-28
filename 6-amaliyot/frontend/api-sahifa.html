@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tashqi API — Xorazm Dasturxoni</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="tepa">
+    <div class="konteyner header-ichki">
+      <div class="header-ust">
+        <h1>Tashqi API</h1>
+        <div class="header-amallar">
+          <button type="button" class="tungi-rejim-btn" aria-pressed="false">Tungi rejim</button>
+          <a href="katalog.html" class="savat-havola">
+            Savat: <span class="savat-hisoblagich">0</span>
+          </a>
+          <button type="button" id="burger-btn" class="burger-btn" aria-label="Menyuni ochish" aria-expanded="false">
+            ☰
+          </button>
+        </div>
+      </div>
+      <nav id="asosiy-nav">
+        <ul>
+          <li><a href="index.html">Bosh sahifa</a></li>
+          <li><a href="katalog.html">Katalog</a></li>
+          <li><a href="api-sahifa.html">Tashqi API</a></li>
+          <li><a href="aloqa.html">Aloqa</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="konteyner">
+    <section>
+      <h2>Davlatlar ma'lumotlari (REST Countries API)</h2>
+      <form id="api-qidiruv-forma" class="forma">
+        <div class="maydon">
+          <label for="davlat-input">Davlat nomini kiriting</label>
+          <input type="text" id="davlat-input" placeholder="Masalan: Uzbekistan, Turkey, Japan..." required>
+        </div>
+        <button type="submit" id="api-qidiruv-btn" class="btn btn-asosiy">Qidirish</button>
+        <p id="api-holat" class="natija-satr" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section>
+      <div id="api-natija" class="taomlar"></div>
+    </section>
+  </main>
+
+  <script src="js/ui.js"></script>
+  <script src="js/tashqi-api.js"></script>
+</body>
+</html>
